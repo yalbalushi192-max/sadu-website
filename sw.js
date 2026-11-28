@@ -2,7 +2,7 @@
    It keeps a copy of the site's files on the device so Sadu opens without internet.
    Pages are served from the copy at once, then refreshed from the internet in the background,
    so an update reaches the device on the next visit. Raise VERSION when files are added or removed. */
-var VERSION = 'sadu-v6';
+var VERSION = 'sadu-v7';
 var FILES = [
   './', 'learn.html', 'index.html', 'ar.html', 'bay.html', 'teacher.html', 'manifest.webmanifest',
   'css/site.css', 'css/learn.css',

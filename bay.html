@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Sentry: emails the owner when the site breaks. Sends only the error, never names, progress or IP addresses. -->
+<script>window.sentryOnLoad=function(){Sentry.init({sendDefaultPii:false,beforeSend:function(e){delete e.user;return e;}});};</script>
+<script src="https://js-de.sentry-cdn.com/8a4b128ca3af4c8e3cee790b2901fc66.min.js" crossorigin="anonymous"></script>
 <title>Sadu Bay</title>
 <meta name="theme-color" content="#2C8FCB">
 <link rel="manifest" href="manifest.webmanifest">
