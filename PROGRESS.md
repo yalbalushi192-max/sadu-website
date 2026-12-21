@@ -81,6 +81,7 @@ A. Ideas from the best children's learning apps (owner's request; Sadu's own loo
 
 ## Done
 
+- 2026-12-21: Home page polish, English and Arabic (owner approved the look): hero card straight with 1-6 markers, floating shapes removed, flat buttons, one soft card shadow, course cards open on a click anywhere and use 4 group colours (home page only), line icons instead of emoji, lighter text weights. Known old bug, not fixed here: Letter Catch throws "reading 'word'" when "hear" is pressed before a round starts.
 - Redesigned learn.html (dashboard, course path, lesson player, family report).
 - Learning plan (strengths, weaknesses, next steps, at-home tips).
 - Child's photo, kept on the device only.
