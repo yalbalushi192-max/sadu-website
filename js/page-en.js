@@ -92,7 +92,12 @@ class Component extends DCLogic {
     // the real courses (js/courses.js), for the Courses section
     out.realCourses = (window.SADU_COURSES || []).map(function (c) {
       var t = function (o) { return o == null ? '' : typeof o === 'string' ? o : o['en'] || o.en; };
-      return { name: t(c.name), age: t(c.age), count: c.lessons.length, color: c.color, tint: c.tint || '#F1ECE0',
+      // home page only: one colour per subject group, so the grid reads as 4 groups, not 15 colours
+      var G = { lang: ['#3FA9F5', '#D2E5FD'], num: ['#FFC93C', '#FFE9A8'], sci: ['#2ED3A6', '#B9F3E2'], art: ['#FF7A45', '#FFD3C0'] };
+      var GROUP = { phonics: 'lang', 'arabic-phonics': 'lang', english: 'lang', arabic: 'lang', 'english-plus': 'lang', 'arabic-plus': 'lang',
+        coding: 'num', math: 'num', 'math-plus': 'num', science: 'sci', 'science-plus': 'sci', animals: 'sci', world: 'sci', art: 'art', adab: 'art' };
+      var g = G[GROUP[c.id]];
+      return { name: t(c.name), age: t(c.age), count: c.lessons.length, color: g ? g[0] : c.color, tint: g ? g[1] : (c.tint || '#F1ECE0'),
         sample: c.lessons.slice(0, 3).map(function (l) { return t(l.title); }).join(' · ') };
     });
     var es = this.state.enroll;

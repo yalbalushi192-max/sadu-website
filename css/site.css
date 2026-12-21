@@ -11,3 +11,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #2320
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}
 }
 
+.card{position:relative}
+.card-link::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.card:hover{box-shadow:0 12px 28px -14px rgba(35,32,74,.35)!important}
